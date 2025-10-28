@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi there, I'm David 👋
 
-<!--
-**jd-tech-930/jd-tech-930** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Full-Stack AI & Blockchain Developer** passionate about building Web3, AI Agents, and high-performance systems.
 
-Here are some ideas to get you started:
+### 🔧 Tech Stack
+- Frontend: React, Next.js, React Native, Vue
+- Backend: Node.js, Python, NestJS, FastAPI
+- Web3: Solidity, Rust (Solana), ethers.js, web3.js
+- Cloud: AWS, GCP, Docker, Kubernetes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+- 🧠 AI Rehab Estimator
+- 💸 DeFi Trading Bot (ETH/BSC/Solana)
+- 🔗 NFT Launchpad Platform
+
+📫 Reach me at [jind93000@gmail.com](mailto:jind93000@gmail.com)
